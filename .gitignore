@@ -33,4 +33,4 @@ Thumbs.db
 
 # Build
 /bin/
-/dist/
+/dist/repomix-output.xml
