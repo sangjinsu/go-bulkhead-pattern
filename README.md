@@ -1,6 +1,17 @@
 # Bulkhead Pattern 구현
 
-Go Fiber 웹 애플리케이션으로 시스템 탄력성과 장애 격리를 위한 **Bulkhead Pattern(격벽 패턴)**을 시연합니다. 이 패턴은 시스템의 한 부분에서 발생한 장애가 다른 부분으로 전파되는 것을 리소스 격리를 통해 방지합니다.
+<div align="center">
+
+![Go](https://img.shields.io/badge/Go-1.25.1-00ADD8?style=flat&logo=go&logoColor=white)
+![Fiber](https://img.shields.io/badge/Fiber-v2.52.9-00ADD8?style=flat&logo=fiber&logoColor=white)
+
+![License](https://img.shields.io/badge/license-MIT-97CA00?style=flat)
+![Pattern](https://img.shields.io/badge/pattern-Bulkhead-FF6B6B?style=flat&logo=amazonapigateway&logoColor=white)
+![Docs](https://img.shields.io/badge/docs-한국어-007EC6?style=flat&logo=googledocs&logoColor=white)
+
+</div>
+
+Go Fiber 웹 애플리케이션으로 시스템 탄력성과 장애 격리를 위한 **Bulkhead Pattern(격벽 패턴)** 을 시연합니다. 이 패턴은 시스템의 한 부분에서 발생한 장애가 다른 부분으로 전파되는 것을 리소스 격리를 통해 방지합니다.
 
 ## 🎯 Bulkhead Pattern이란?
 
